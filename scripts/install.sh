@@ -24,6 +24,7 @@ VENDORED=(
   "nextlevelbuilder/ui-ux-pro-max-skill|ui-ux-pro-max design brand banner-design design-system ui-styling slides"
   "coreyhaines31/marketingskills|copywriting copy-editing content-strategy social ad-creative ads seo-audit ai-seo marketing-psychology marketing-plan marketing-ideas cro launch emails cold-email pricing offers video image"
   "supabase/agent-skills|supabase supabase-postgres-best-practices"
+  "heygen-com/hyperframes|hyperframes hyperframes-animation hyperframes-audio hyperframes-cli hyperframes-core hyperframes-creative hyperframes-keyframes hyperframes-registry hyperframes-studio media-use embedded-captions faceless-explainer figma general-video motion-graphics music-to-video pr-to-video product-launch-video remotion-to-hyperframes slideshow talking-head-recut"
 )
 
 # add_skills <target-dir> <entry...>: installs each "repo|skills" entry, skipping skills already present.
