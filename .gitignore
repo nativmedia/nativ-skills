@@ -1,0 +1,19 @@
+# Upstream-only skills (no published license) — fetched by scripts/install.sh, never committed
+.claude/skills/vercel-react-best-practices/
+.claude/skills/web-design-guidelines/
+.claude/skills/vercel-composition-patterns/
+.claude/skills/deploy-to-vercel/
+.claude/skills/remotion-best-practices/
+.claude/skills/remotion-create/
+.claude/skills/remotion-captions/
+.claude/skills/remotion-markup/
+.claude/skills/remotion-render/
+
+# Written by the skills CLI when installing into the project
+skills-lock.json
+.agents/
+
+.DS_Store
+__pycache__/
+node_modules/
+.claude/settings.local.json
