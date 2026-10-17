@@ -8,6 +8,13 @@
 .claude/skills/remotion-captions/
 .claude/skills/remotion-markup/
 .claude/skills/remotion-render/
+.claude/skills/remotion-docs/
+.claude/skills/remotion-interactivity/
+.claude/skills/remotion-maps/
+.claude/skills/remotion-multimedia/
+.claude/skills/remotion-saas/
+.claude/skills/remotion-studio/
+.claude/skills/remotion-upgrade/
 
 # Written by the skills CLI when installing into the project
 skills-lock.json

@@ -27,7 +27,7 @@ git diff --stat                 # periksa perubahan
 git commit -am "Update skills" && git push
 ```
 
-## Isi koleksi (80 skill)
+## Isi koleksi (88 skill)
 
 ### 🤖 AI & Engineering
 | Skill | Sumber |
@@ -54,7 +54,8 @@ git commit -am "Update skills" && git push
 |---|---|
 | `hyperframes` (pintu masuk), `hyperframes-core`, `hyperframes-animation`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-audio`, `hyperframes-cli`, `hyperframes-registry`, `hyperframes-studio`, `media-use` | heygen-com/hyperframes |
 | `product-launch-video`, `motion-graphics`, `general-video`, `faceless-explainer`, `music-to-video`, `talking-head-recut`, `embedded-captions`, `slideshow`, `pr-to-video`, `figma`, `remotion-to-hyperframes` | heygen-com/hyperframes |
-| `remotion-best-practices`, `remotion-create`, `remotion-captions`, `remotion-markup`, `remotion-render` ⬇ | remotion-dev/skills |
+| `remotion-best-practices`, `remotion-create`, `remotion-captions`, `remotion-markup`, `remotion-render`, `remotion-docs`, `remotion-interactivity`, `remotion-maps`, `remotion-multimedia`, `remotion-saas`, `remotion-studio`, `remotion-upgrade` ⬇ | remotion-dev/skills |
+| `remotion-motion-graphics` | haidrrrry/claude-remotion-skill |
 
 ⬇ = tidak disimpan di repo ini. Skill ini diambil dari sumber aslinya oleh `scripts/install.sh`, karena repo sumbernya tidak mencantumkan lisensi.
 

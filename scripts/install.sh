@@ -13,7 +13,7 @@ GLOBAL_DIR="$HOME/.claude/skills"
 # Skills whose source repo publishes no license: never copied into this repo, always fetched from upstream.
 UPSTREAM_ONLY=(
   "vercel-labs/agent-skills|vercel-react-best-practices web-design-guidelines vercel-composition-patterns deploy-to-vercel"
-  "remotion-dev/skills|remotion-best-practices remotion-create remotion-captions remotion-markup remotion-render"
+  "remotion-dev/skills|remotion-best-practices remotion-create remotion-captions remotion-markup remotion-render remotion-docs remotion-interactivity remotion-maps remotion-multimedia remotion-saas remotion-studio remotion-upgrade"
 )
 
 # Vendored skills (MIT / Apache-2.0) and where they come from. Used by --update.
@@ -24,6 +24,7 @@ VENDORED=(
   "nextlevelbuilder/ui-ux-pro-max-skill|ui-ux-pro-max design brand banner-design design-system ui-styling slides"
   "coreyhaines31/marketingskills|copywriting copy-editing content-strategy social ad-creative ads seo-audit ai-seo marketing-psychology marketing-plan marketing-ideas cro launch emails cold-email pricing offers video image"
   "supabase/agent-skills|supabase supabase-postgres-best-practices"
+  "haidrrrry/claude-remotion-skill|remotion-motion-graphics"
   "heygen-com/hyperframes|hyperframes hyperframes-animation hyperframes-audio hyperframes-cli hyperframes-core hyperframes-creative hyperframes-keyframes hyperframes-registry hyperframes-studio media-use embedded-captions faceless-explainer figma general-video motion-graphics music-to-video pr-to-video product-launch-video remotion-to-hyperframes slideshow talking-head-recut"
 )
 
