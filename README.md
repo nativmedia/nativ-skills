@@ -1,5 +1,15 @@
 # Nativ Skills
 
+Koleksi skill untuk memperluas alur kerja asisten AI.
+
+**Mulai di sini**
+
+Baca `SOURCES.md` untuk asal dan atribusi. Pilih skill yang sesuai dan uji dengan satu tugas setelah memulai ulang Claude Code.
+
+---
+
+# Nativ Skills
+
 Koleksi skill Claude untuk **Nativ Creative Agency**: AI development, desain, dan marketing dalam satu tempat. Clone sekali, dan skill langsung tersedia di komputer mana pun dan di sesi cloud Claude Code.
 
 ## Cara pakai
